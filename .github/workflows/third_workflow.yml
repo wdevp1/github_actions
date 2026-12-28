@@ -5,8 +5,14 @@ jobs:
   run-first-command:
     runs-on: ubuntu-latest
     steps:
-      - name: List Files and Copy Repo
+      - name: List Files
         run: ls -a
-      - uses: actions/checkout@v7
+      #- uses: actions/checkout@v7
+      - name: Copy Files
+        run: |
+          git init
+          git remote add origin "https://$GITHUB_ACTOR:${{secrets.GITHUB_TOKEN}}@github.com/$GITHUB_REPOSITORY.git"
+          git fetch origin
+          git checkout main
       - name: List Files
         run: ls -a
