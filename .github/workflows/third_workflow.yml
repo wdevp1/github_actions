@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: List Files
-        run: ls -a
+        run: lsfgf -a
       #- uses: actions/checkout@v7
       - name: Copy Files
         run: |
