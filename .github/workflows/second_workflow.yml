@@ -13,7 +13,7 @@ jobs:
       - name: Diplay Node Version on Windows
         run: node -v
   run-second-command:
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     needs: run-first-command
     steps:
       - name: Diplay Node Version on MacOs
